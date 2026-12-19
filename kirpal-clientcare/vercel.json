@@ -1,0 +1,17 @@
+{
+  "version": 2,
+  "buildCommand": "npm run build",
+  "devCommand": "npm run dev",
+  "installCommand": "npm install",
+  "framework": "nextjs",
+  "crons": [
+    {
+      "path": "/api/cron/expiry-check",
+      "schedule": "0 6 * * *"
+    },
+    {
+      "path": "/api/cron/notification-retry",
+      "schedule": "0 */4 * * *"
+    }
+  ]
+}
